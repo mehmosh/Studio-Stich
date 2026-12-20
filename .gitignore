@@ -1,0 +1,7 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# Keep the uploads folder but not user-uploaded files
+uploads/*
+!uploads/.gitkeep

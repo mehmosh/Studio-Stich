@@ -1,0 +1,11 @@
+# Studio Stitched - Group 3 Crochet E-Commerce Store
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+<FilesMatch "^(database\.sql|README\.md|\.htaccess)$">
+    Require all denied
+</FilesMatch>
