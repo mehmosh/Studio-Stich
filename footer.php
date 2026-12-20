@@ -72,7 +72,7 @@ $prefix = base_prefix();
         </div>
 
         <div class="footer-bottom">
-            <p class="footer-copy">&copy; <?php echo date('Y'); ?> Studio Stitched &middot; Fatima Farhat &middot; Handmade with love (Group 3 ICT Project)</p>
+            <p class="footer-copy">&copy; <?php echo date('Y'); ?> Studio Stitched &middot; Group 3 &middot; Handmade with love (ICT Project)</p>
             <div class="payment-labels" aria-label="Supported payment options">
                 <span>Cash on Delivery</span>
                 <span>Bank Transfer</span>
